@@ -1,3 +1,3 @@
-Welcome to the S.I.L.O.S wiki!
+Welcome to the SIL wiki!
 
-This wiki page is under development, but in the meanwhile please refer to the read me and the examples folder for documentation. 
+This wiki page is under development, but in the meanwhile please refer to the README and the examples folder for documentation. 
