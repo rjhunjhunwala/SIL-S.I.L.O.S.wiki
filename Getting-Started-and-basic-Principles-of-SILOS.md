@@ -6,4 +6,4 @@ Each command is written on a different line, and each command can be prefixed by
 
 Loops are currently unsupported, but there is support for functions as well as both conditional and unconditional jumps. These two tools allow SIL to be Turing Complete, but minimal. Despite it's focus on simplicity, SIL is not intended to be a "Turing Tarpit".
 
-Each variable is any printable non-white-space single character identifier. Every variable occupies the spot represented by it's Unicode code-point on the heap. 
+Any non-whitespace single character identifier may be used as a variable name. A variable takes the spot on the heap represented by the Unicode code-point of it's identifier. For example, 'A' is stored at spot 65.  
